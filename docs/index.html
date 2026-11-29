@@ -1828,7 +1828,7 @@ function setDashWx(el, text, isAlert){
   var alert = !!isAlert || /NWS|Flood Warning|Storm Warning|Heat Advisory|Hurricane|Tropical|Tornado|Severe/i.test(s);
   el.className = alert ? 'glance__wx glance__wx--alert' : 'glance__wx';
   if (alert) {
-    el.innerHTML = '<svg class="glance__wx-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9v4" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17" r="1" fill="#F0A846" stroke="none"/><path d="M12 3.6 21 19.5H3L12 3.6z" stroke-width="2" stroke-linejoin="round"/></svg><span>' + esc(s) + '</span>';
+    el.innerHTML = '<svg class="glance__wx-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9v4" fill="none" stroke="#F0A846" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17" r="1" fill="#F0A846" stroke="none"/><path d="M12 3.6 21 19.5H3L12 3.6z" fill="none" stroke="#F0A846" stroke-width="2" stroke-linejoin="round"/></svg><span>' + esc(s) + '</span>';
   } else {
     el.textContent = s;
   }
