@@ -436,6 +436,12 @@
     .tvticker__in { display: inline-block; font-size: 19px; color: #fff; padding-left: 100%; animation: tvscroll 60s linear infinite; }
     @keyframes tvscroll { to { transform: translateX(-100%); } }
     .tvnote { margin: 12px 2px 0; font-size: 18px; color: var(--gray); }
+    /* TV tab = the REAL board (2026-11-30, Sanjay: the imitation "is not the
+       real one"): the live Office TV page embedded at its native 1920x1080
+       and scaled to fit the tab width. */
+    .tvframe-wrap { position: relative; width: 100%; overflow: hidden; border-radius: 18px; background: #0b1530; margin-top: 14px; }
+    #tvFrame { width: 1920px; height: 1080px; border: 0; display: block; transform-origin: 0 0; background: #0b1530; }
+    .tvopen { color: var(--gold); font-weight: 700; text-decoration: none; }
     /* TV mode on a phone (2026-11-20, Sanjay: TV tab layout wrong): the wall
        board's fixed 104px time gutter and 20px rows crush into a ~350px
        column. Below 700px the board switches to phone metrics — time wraps
@@ -2551,17 +2557,27 @@ function repaintAlerts(){
   if (window.SharmaPush) SharmaPush.mount(host.firstChild);
 }
 
-/* --- TV mode: the Office TV wall board as a display mode of Home
-   (2026-11-20). Same data flow as the board (Office TV data.json, Mark's
-   sections and ALL-CAPS titles, ticker labelled News). DISPLAY ONLY:
-   whitelisted fields — never money, never private notes, never phone
-   numbers. Auto-refreshes while it is the open tab. --- */
+/* --- TV mode: the Office TV wall board inside Home. Since 2026-11-30
+   (Sanjay: the re-rendered imitation "is not the real one") the tab embeds
+   the REAL board page in a scaled frame — same page the office screen
+   runs, with its own data refresh. The board itself stays display-only:
+   never money, never private notes. --- */
 function buildTV(page){
   PAGES.tv = page;
   page.setHeader({ title: 'TV Mode', trail: TRAIL_BTN });
-  page.html('<div class="wrap wrap--tv"><div class="sk-pagehead"><div><h1 class="sk-title">TV Mode</h1><p class="sk-note">Office TV board — display mode</p></div></div><div id="tvBody">' + skelHtml(4) + '</div><p class="tvnote">The Office TV wall board, inside SHARMA360. It shows schedule, inspections, to-schedule, new bids and headlines only — no money and no private notes, ever.</p><footer>Sharma Electric &amp; HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
+  page.html('<div class="wrap wrap--tv"><div class="sk-pagehead"><div><h1 class="sk-title">TV Mode</h1><p class="sk-note">Office TV board — display mode</p></div></div><div class="tvframe-wrap" id="tvFrameWrap"><iframe id="tvFrame" src="https://sharmaelechvac.github.io/sharma-office-tv/" title="Office TV board"></iframe></div><p class="tvnote">The actual Office TV wall board, live inside SHARMA360 — the same page the office screen runs. It shows schedule, inspections, to-schedule, new bids and headlines only — no money and no private notes, ever.</p><p class="tvnote"><a class="tvopen" href="https://sharmaelechvac.github.io/sharma-office-tv/" target="_blank" rel="noopener">Open the board full screen ›</a></p><footer>Sharma Electric &amp; HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
   page.refreshable(function(){ repaintTV(); return Promise.resolve(); });
-  repaintTV();
+  if (!window.__tvFitBound) { window.__tvFitBound = true; window.addEventListener('resize', fitTvFrame); }
+  fitTvFrame();
+  setTimeout(fitTvFrame, 80);
+}
+function fitTvFrame(){
+  var wrap = document.getElementById('tvFrameWrap'); var fr = document.getElementById('tvFrame');
+  if (!wrap || !fr) return;
+  var w = wrap.clientWidth || 0; if (!w) return;
+  var s = w / 1920;
+  fr.style.transform = 'scale(' + s + ')';
+  wrap.style.height = Math.round(1080 * s) + 'px';
 }
 function tvClockText(){ try { return new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).format(new Date()); } catch (e) { return ''; } }
 function tvRow(time, title, sub, chip){
@@ -2604,7 +2620,11 @@ function renderTV(d){
   html += '</div>';
   host.innerHTML = html;
 }
-function repaintTV(){ if (PAGES.tv) fetchTv(renderTV); }
+function repaintTV(){
+  var fr = document.getElementById('tvFrame');
+  if (fr) { try { fr.src = fr.src; } catch (e) {} }
+  fitTvFrame();
+}
 
 var BUILDERS = { apps: buildApps, today: buildToday, news: buildNews, alerts: buildAlerts, tv: buildTV };
 function route(){
