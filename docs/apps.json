@@ -66,6 +66,13 @@
        "g": false,
        "n": "Material Pricing",
        "d": "Supplier prices \u2014 Elec \u00b7 HVAC \u00b7 Combined"
+      },
+      {
+       "u": "https://sharmaelechvac.github.io/sharma-inventory/",
+       "i": "i-clipboard",
+       "g": false,
+       "n": "Inventory",
+       "d": "Stock on hand \u00b7 Out on jobs \u00b7 Low stock"
       }
      ]
     }
