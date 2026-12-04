@@ -11,34 +11,55 @@
        "i": "i-calendar",
        "g": true,
        "n": "My Day",
-       "d": "Today\u2019s route \u2014 stops, drive times, materials"
+       "d": "Today’s route — stops, drive times, materials"
+      },
+      {
+       "u": "https://sharmaelechvac.github.io/sharma-owner-checklist/",
+       "i": "i-check",
+       "g": true,
+       "n": "Owner Checklist",
+       "d": "The morning run — 8 items · streak · history"
+      },
+      {
+       "u": "https://sharmaelechvac.github.io/sharma-roberto-day/",
+       "i": "i-calendar",
+       "g": true,
+       "n": "Roberto's Day",
+       "d": "Roberto’s route — stops, map, the day"
+      },
+      {
+       "u": "https://sharmaelechvac.github.io/sharma-jobs-field/",
+       "i": "i-clipboard",
+       "g": true,
+       "n": "Jobs & Field",
+       "d": "Jobs · Schedule · Permits · Inspections · Punch"
       },
       {
        "u": "#/tv",
        "i": "i-tv",
        "g": false,
        "n": "Office TV",
-       "d": "Wall board \u2014 TV mode inside Home"
+       "d": "Wall board — TV mode inside Home"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharma-news/",
        "i": "i-globe",
        "g": false,
        "n": "Sharma News",
-       "d": "Legal + finance briefings \u00b7 daily \u00b7 archive"
+       "d": "Legal + finance briefings · daily · archive"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharma-legal-briefing/",
        "i": "i-doc",
        "g": false,
        "n": "Legal Briefing",
-       "d": "Daily legal news \u00b7 Harvey \u00b7 archive"
+       "d": "Daily legal news · Harvey · archive"
       },
       {
        "u": "https://sharmaelechvac.github.io/sanjay-hub/",
        "i": "i-link",
        "g": false,
-       "n": "Sanjay\u2019s Hub",
+       "n": "Sanjay’s Hub",
        "d": "Every link, job by job"
       }
      ]
@@ -51,28 +72,28 @@
        "i": "i-users",
        "g": false,
        "n": "CRM",
-       "d": "Clients \u00b7 Quotes \u00b7 Jobs \u00b7 Invoices"
+       "d": "Clients · Quotes · Jobs · Invoices"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharma-ar/",
        "i": "i-dollar",
        "g": false,
        "n": "Sharma Finance",
-       "d": "AR \u00b7 P&L \u00b7 Budget \u00b7 Collections"
+       "d": "AR · P&L · Budget · Collections"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharma-material-pricing/",
        "i": "i-list",
        "g": false,
        "n": "Material Pricing",
-       "d": "Supplier prices \u2014 Elec \u00b7 HVAC \u00b7 Combined"
+       "d": "Supplier prices — Elec · HVAC · Combined"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharma-inventory/",
        "i": "i-clipboard",
        "g": false,
        "n": "Inventory",
-       "d": "Stock on hand \u00b7 Out on jobs \u00b7 Low stock"
+       "d": "Stock on hand · Out on jobs · Low stock"
       }
      ]
     }
@@ -87,14 +108,14 @@
        "i": "i-briefcase",
        "g": false,
        "n": "Bids",
-       "d": "Commercial + residential bids \u00b7 Mark Cuban"
+       "d": "Commercial + residential bids · Mark Cuban"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharma-pending-bids/",
        "i": "i-doc",
        "g": false,
        "n": "Pending Bids",
-       "d": "Takeoff bid sheets \u00b7 exportable PDF"
+       "d": "Takeoff bid sheets · exportable PDF"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharma-lead-finder/",
@@ -108,19 +129,19 @@
        "i": "i-users",
        "g": false,
        "n": "Lead Tracker",
-       "d": "1,907-builder master tracker \u00b7 contacted/responded"
+       "d": "1,907-builder master tracker · contacted/responded"
       },
       {
        "u": "https://muse.ai/s/buzzdrafts-rxd6xcxyit0xtrz/4FW0cWLV2mE7J_SrrlzVtLW2pyqSUNzouYRWa2kpuPw",
        "i": "i-edit",
        "g": false,
        "n": "BuzzDrafts",
-       "d": "Engineering drawings \u2014 internal"
+       "d": "Engineering drawings — internal"
       }
      ]
     },
     {
-     "name": "Field \u2014 SHARMATRACK",
+     "name": "Field — SHARMATRACK",
      "count": "11 apps",
      "rows": [
       {
@@ -128,35 +149,35 @@
        "i": "i-users",
        "g": true,
        "n": "Owner Edition",
-       "d": "All clients & jobs \u2014 one page"
+       "d": "All clients & jobs — one page"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharma-drawings/",
        "i": "i-doc",
        "g": false,
        "n": "Drawings",
-       "d": "Plan sets by job \u00b7 Elec + HVAC"
+       "d": "Plan sets by job · Elec + HVAC"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-crew",
        "i": "i-house",
        "g": false,
        "n": "Z Brothers",
-       "d": "Crew app \u00b7 Dunnellon"
+       "d": "Crew app · Dunnellon"
       },
       {
        "u": "https://sharmaelechvac.github.io/exj-root-tracker",
        "i": "i-house",
        "g": false,
        "n": "EXJ Root Tracker",
-       "d": "5 houses \u00b7 Marion Oaks"
+       "d": "5 houses · Marion Oaks"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-nok/",
        "i": "i-house",
        "g": false,
        "n": "NOK Construction",
-       "d": "Glaze \u00b7 Antle"
+       "d": "Glaze · Antle"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-mrcela/",
@@ -170,58 +191,65 @@
        "i": "i-house",
        "g": false,
        "n": "DNR Contracting",
-       "d": "Mukherjee \u00b7 Tampa"
+       "d": "Mukherjee · Tampa"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-logan/",
        "i": "i-house",
        "g": false,
        "n": "Logan Construction",
-       "d": "Bella Collina \u00b7 HVAC"
+       "d": "Bella Collina · HVAC"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-brross/",
        "i": "i-house",
        "g": false,
        "n": "BR Ross Construction",
-       "d": "Fisher Loop \u00b7 Electric"
+       "d": "Fisher Loop · Electric"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack",
        "i": "i-pin",
        "g": false,
        "n": "SHARMATRACK Website",
-       "d": "\u201cThe software is us\u201d"
+       "d": "“The software is us”"
       },
       {
        "u": "https://sharmaelechvac.github.io/sample-house-citrus-craft-homes",
        "i": "i-house",
        "g": false,
-       "n": "Sample House \u2014 Citrus Craft",
+       "n": "Sample House — Citrus Craft",
        "d": "Builder showcase"
       }
      ]
     },
     {
      "name": "Client-facing",
-     "count": "6 apps",
+     "count": "7 apps",
      "rows": [
       {
-       "u": "https://sharmaelechvac.github.io/sharma-builders",
+       "u": "https://sharmaelechvac.github.io/sharma-customer/",
+       "i": "i-home",
+       "g": false,
+       "n": "Customer App",
+       "d": "Builder and homeowner front door"
+      },
+      {
+       "u": "https://sharmaelechvac.github.io/sharma-customer/builders/",
        "i": "i-mail",
        "g": false,
        "n": "Builders Application",
-       "d": "The cold-email link"
+       "d": "The cold-email link · builder door"
       },
       {
-       "u": "https://sharmaelechvac.github.io/homeowner-hub",
+       "u": "https://sharmaelechvac.github.io/sharma-customer/homeowners/",
        "i": "i-home",
        "g": false,
        "n": "Homeowner Hub",
        "d": "Homeowner start page"
       },
       {
-       "u": "https://sharmaelechvac.github.io/smart-home-picker",
+       "u": "https://sharmaelechvac.github.io/sharma-customer/pickers/smart-home-picker/",
        "i": "i-bolt",
        "g": false,
        "n": "Smart Home Picker",
@@ -235,7 +263,7 @@
        "d": "Change-out options"
       },
       {
-       "u": "https://sharmaelechvac.github.io/electrical-app",
+       "u": "https://sharmaelechvac.github.io/sharma-customer/pickers/electrical-app/",
        "i": "i-bolt",
        "g": false,
        "n": "Electrical Picker",
@@ -245,7 +273,7 @@
        "u": "https://sharmaelechvac.github.io/sample-house-any-builder-template",
        "i": "i-house",
        "g": false,
-       "n": "Sample House \u2014 Template",
+       "n": "Sample House — Template",
        "d": "Any-builder version"
       }
      ]
@@ -255,25 +283,25 @@
      "count": "3 apps",
      "rows": [
       {
-       "u": "https://sharmaelechvac.github.io/sharma-education/",
-       "i": "i-note",
+       "u": "https://sharmaelechvac.github.io/sharma-training/",
+       "i": "i-doc",
        "g": false,
-       "n": "Education",
-       "d": "All learning apps \u2014 one page"
+       "n": "Training",
+       "d": "Rough-in course · Code lookup · How-tos · Quizzes"
       },
       {
-       "u": "https://sharmaelechvac.github.io/sharma-nec-code/",
+       "u": "https://sharmaelechvac.github.io/sharma-training/#/code",
        "i": "i-doc",
        "g": false,
        "n": "NEC Code",
-       "d": "NEC 2020 field book \u00b7 lookup & calcs"
+       "d": "NEC 2020 field book · lookup & calcs"
       },
       {
-       "u": "https://sharmaelechvac.github.io/sharma-rough-in-guide/",
+       "u": "https://sharmaelechvac.github.io/sharma-training/#/course",
        "i": "i-doc",
        "g": false,
        "n": "Rough-In Guide",
-       "d": "Field rough-in guide \u00b7 crew training"
+       "d": "Field rough-in course · crew training"
       }
      ]
     },
@@ -292,7 +320,7 @@
        "u": "https://grok.com",
        "i": "i-send",
        "g": false,
-       "n": "Grok \u2014 Bot Team",
+       "n": "Grok — Bot Team",
        "d": "SuperGrok account"
       }
      ]
@@ -361,64 +389,64 @@
        "u": "https://sharmaelechvac.github.io/sharmatrack-crew/3131/",
        "i": "i-house",
        "g": false,
-       "n": "Eunice \u00b7 House 1",
-       "d": "Z Brothers \u00b7 Dunnellon"
+       "n": "Eunice · House 1",
+       "d": "Z Brothers · Dunnellon"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-crew/3262/",
        "i": "i-house",
        "g": false,
-       "n": "Eunice \u00b7 House 2",
-       "d": "Z Brothers \u00b7 Dunnellon"
+       "n": "Eunice · House 2",
+       "d": "Z Brothers · Dunnellon"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-crew/3286/",
        "i": "i-house",
        "g": false,
-       "n": "Eunice \u00b7 House 3",
-       "d": "Z Brothers \u00b7 Dunnellon"
+       "n": "Eunice · House 3",
+       "d": "Z Brothers · Dunnellon"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-crew/3274/",
        "i": "i-house",
        "g": false,
-       "n": "Eunice \u00b7 House 4",
-       "d": "Z Brothers \u00b7 Dunnellon"
+       "n": "Eunice · House 4",
+       "d": "Z Brothers · Dunnellon"
       },
       {
        "u": "https://sharmaelechvac.github.io/exj-root-tracker/212/",
        "i": "i-house",
        "g": false,
        "n": "212 Marion Oaks Golf Rd",
-       "d": "EXJ Root \u00b7 Marion Oaks"
+       "d": "EXJ Root · Marion Oaks"
       },
       {
        "u": "https://sharmaelechvac.github.io/exj-root-tracker/17385/",
        "i": "i-house",
        "g": false,
        "n": "17385 SW 25th Cir",
-       "d": "EXJ Root \u00b7 Marion Oaks"
+       "d": "EXJ Root · Marion Oaks"
       },
       {
        "u": "https://sharmaelechvac.github.io/exj-root-tracker/14065/",
        "i": "i-house",
        "g": false,
        "n": "14065 SW 48th Ave",
-       "d": "EXJ Root \u00b7 Marion Oaks"
+       "d": "EXJ Root · Marion Oaks"
       },
       {
        "u": "https://sharmaelechvac.github.io/exj-root-tracker/16321/",
        "i": "i-house",
        "g": false,
        "n": "16321 SW 26th Terrace Rd",
-       "d": "EXJ Root \u00b7 Marion Oaks"
+       "d": "EXJ Root · Marion Oaks"
       },
       {
        "u": "https://sharmaelechvac.github.io/exj-root-tracker/601/",
        "i": "i-house",
        "g": false,
        "n": "601 Marion Oaks Golf Rd",
-       "d": "EXJ Root \u00b7 Marion Oaks"
+       "d": "EXJ Root · Marion Oaks"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-nok/glaze/",
@@ -439,7 +467,7 @@
        "i": "i-house",
        "g": false,
        "n": "16051 Vetta Dr",
-       "d": "Logan Construction \u00b7 Bella Collina \u00b7 HVAC"
+       "d": "Logan Construction · Bella Collina · HVAC"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-mrcela/blandford/",
@@ -453,7 +481,7 @@
        "i": "i-bolt",
        "g": false,
        "n": "Smart Switches",
-       "d": "9700 Blandford \u00b7 Crestron tracker"
+       "d": "9700 Blandford · Crestron tracker"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-dnr/mukherjee/",
@@ -474,13 +502,13 @@
        "i": "i-doc",
        "g": false,
        "n": "Code of Conduct",
-       "d": "Crew rules \u00b7 EN / ES"
+       "d": "Crew rules · EN / ES"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharmatrack-crew/links/",
        "i": "i-link",
        "g": false,
-       "n": "SHARMATRACK \u2014 Links",
+       "n": "SHARMATRACK — Links",
        "d": "Launcher page for the trackers"
       }
      ]
