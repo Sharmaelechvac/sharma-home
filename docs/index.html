@@ -70,7 +70,7 @@
   <link rel="stylesheet" href="push.css?v=2026-11-22.37">
   <script src="https://sharma-kit.sharma-crew.workers.dev/sharma-kit.js" defer></script>
   <title>SHARMA360</title>
-  <meta property="og:title" content="SHARMA360 · Sharma Electric &amp;amp; HVAC">
+  <meta property="og:title" content="SHARMA360 · Sharma Electric & HVAC">
   <meta property="og:description" content="Every Sharma app in one place.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sharmaelechvac.github.io/sharma-home/">
@@ -1437,7 +1437,7 @@ html.locked #lock{display:flex;position:fixed;inset:0;z-index:9999;background:#2
 </head>
 <body class="sk">
 <div id="lock"><form class="box" onsubmit="return shUnlock(event)">
-<img src="assets/logo-white.svg" alt="Sharma Electric &amp;amp; HVAC"><h2>SHARMA360</h2><p>Enter passcode</p>
+<img src="assets/logo-white.svg" alt="Sharma Electric & HVAC"><h2>SHARMA360</h2><p>Enter passcode</p>
 <input id="lockpin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="8" autocomplete="off" autofocus>
 <button type="submit">Open</button><div class="err" id="lockerr"></div></form></div>
 <script>
@@ -1492,7 +1492,7 @@ var LOGO_HTML = '<span class="sk-header__logo"><img src="assets/sharma360-logo-r
 var INFO_BTN = '<button class="sk-header__btn js-about" aria-label="About SHARMA360"><svg class="sk-icon"><use href="#i-info"/></svg></button>';
 var REFRESH_BTN = '<button type="button" class="sk-header__btn refresh-btn" data-refresh aria-label="Refresh — get the newest copy of SHARMA360"><svg class="sk-icon"><use href="#i-refresh"/></svg><span class="refresh-label">Refresh</span></button>';
 var TRAIL_BTN = REFRESH_BTN + INFO_BTN;
-function esc(t){ return String(t == null ? "" : t).replace(/[&<>"]/g, function(c){ return {"&":"&amp;amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function esc(t){ return String(t == null ? "" : t).replace(/[&<>"]/g, function(c){ return {"&":"&","<":"<",">":">",'"':"""}[c]; }); }
 function rowHtml(r){ return '<a class="row" href="' + r.u + '"><span class="mono' + (r.g ? ' gold' : '') + '"><svg class="sk-icon"><use href="#' + r.i + '"/></svg></span><span class="rt"><span class="rn">' + esc(r.n) + '</span><span class="rd">' + esc(r.d) + '</span></span><span class="arr"><svg class="sk-icon"><use href="#i-chevron-right"/></svg></span></a>'; }
 /* Jobs screen rows: same row, but the face is the entry's stacked
    builder-logo-over-SHARMATRACK artwork (tileIcon) instead of a glyph. */
@@ -1655,10 +1655,10 @@ function allRows(){ var out = []; if (!DATA) return out; DATA.tabs.forEach(funct
 function buildApps(page){
   PAGES.apps = page;
   page.setHeader({ title: '', trail: TRAIL_BTN });
-  page.html('<div class="wrap wrap--tiles"><div class="sk-pagehead"><div><img src="assets/logo-color.svg" alt="Sharma Electric &amp;amp; HVAC" style="height:54px;width:auto;display:block;margin:4px 0 2px"><p class="sk-note">Every Sharma app — for Sanjay only</p></div>' + viewSegHtml() + '</div>'
+  page.html('<div class="wrap wrap--tiles"><div class="sk-pagehead"><div><img src="assets/logo-color.svg" alt="Sharma Electric & HVAC" style="height:54px;width:auto;display:block;margin:4px 0 2px"><p class="sk-note">Every Sharma app — for Sanjay only</p></div>' + viewSegHtml() + '</div>'
     + '<label class="sk-search"><svg class="sk-icon"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search apps…" autocomplete="off"><button type="button" class="sk-search__clear" aria-label="Clear"><svg class="sk-icon"><use href="#i-close"/></svg></button></label>'
     + '<div id="appsHome" class="' + appsHomeClass() + '">' + appsHomeHtml() + '</div><div class="sk-empty hidden" id="appsNomatch"><div class="sk-empty__icon"><svg class="sk-icon"><use href="#i-search"/></svg></div><p class="sk-empty__title">No Results</p><p class="sk-empty__text" id="appsNomatchText">No app matches that search.</p></div>'
-    + '<footer>Sharma Electric &amp;amp; HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
+    + '<footer>Sharma Electric & HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
   page.refreshable(function(){ return loadData().then(function(){ repaintApps(); }); });
   page.body.querySelectorAll('.viewseg [data-view]').forEach(function(b){
     b.addEventListener('click', function(){
@@ -1701,7 +1701,7 @@ function jobsPageHtml(){
   if (t.length) h += '<h2 class="sec">Trackers</h2><div class="rows">' + t.map(jobRowHtml).join('') + '</div>';
   if (j.length) h += '<h2 class="sec">Job pages</h2><div class="rows">' + j.map(jobRowHtml).join('') + '</div>';
   if (!t.length && !j.length) h += skelHtml(5);
-  return h + '<footer>Sharma Electric &amp;amp; HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>';
+  return h + '<footer>Sharma Electric & HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>';
 }
 function buildJobsPage(page){
   PAGES.jobsPage = page;
@@ -1712,7 +1712,7 @@ function repaintJobs(){ var p = PAGES.jobsPage; if (p) p.html(jobsPageHtml()); }
 function buildToday(page){
   PAGES.today = page;
   page.setHeader({ title: 'Today', trail: TRAIL_BTN });
-  page.html('<div class="wrap"><div id="dash"></div><footer>Sharma Electric &amp;amp; HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis<br><span style="display:inline-flex;align-items:center;gap:7px;margin-top:10px">Powered by <img src="assets/sharma360-logo-reversed.png?v=2026-12-01.2" alt="SHARMA360" style="height:16px;width:auto;background:linear-gradient(160deg,#1a2f61,#264387);padding:5px 8px;border-radius:999px;box-sizing:content-box"></span></footer></div>');
+  page.html('<div class="wrap"><div id="dash"></div><footer>Sharma Electric & HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis<br><span style="display:inline-flex;align-items:center;gap:7px;margin-top:10px">Powered by <img src="assets/sharma360-logo-reversed.png?v=2026-12-01.2" alt="SHARMA360" style="height:16px;width:auto;background:linear-gradient(160deg,#1a2f61,#264387);padding:5px 8px;border-radius:999px;box-sizing:content-box"></span></footer></div>');
   page.refreshable(function(){ loadDashboard(); return loadData(); });
   loadDashboard();
 }
@@ -2007,7 +2007,7 @@ function sportSectionHtml(league){
 function sportsHtml(d){
   window._dashSportsNews = d;
   return sportSectionHtml('NBA') + sportSectionHtml('NFL')
-    + '<a class="sportsall" href="sports.html"><span>All NBA &amp;amp; NFL games</span><span class="sportsall__chev" aria-hidden="true">&#8250;</span></a>';
+    + '<a class="sportsall" href="sports.html"><span>All NBA & NFL games</span><span class="sportsall__chev" aria-hidden="true">&#8250;</span></a>';
 }
 function setSportCount(host, n){
   var sec = host && host.closest('.sportsec');
@@ -2436,7 +2436,7 @@ function newsSkelHtml(){
 function buildNews(page){
   PAGES.news = page;
   page.setHeader({ title: 'News', trail: TRAIL_BTN });
-  page.html('<div class="wrap"><div class="sk-pagehead"><div><h1 class="sk-title">News</h1><p class="sk-note">' + esc(nyDateLabel()) + '</p></div><div class="nw-stamp" id="newsStamp" style="display:none"></div></div><div id="newsBody">' + newsSkelHtml() + '</div><footer>Sharma Electric &amp;amp; HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
+  page.html('<div class="wrap"><div class="sk-pagehead"><div><h1 class="sk-title">News</h1><p class="sk-note">' + esc(nyDateLabel()) + '</p></div><div class="nw-stamp" id="newsStamp" style="display:none"></div></div><div id="newsBody">' + newsSkelHtml() + '</div><footer>Sharma Electric & HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
   page.refreshable(function(){ repaintNews(); return loadData(); });
   repaintNews();
 }
@@ -2560,7 +2560,7 @@ function repaintNews(){
 function buildAlerts(page){
   PAGES.alerts = page;
   page.setHeader({ title: 'Alerts', trail: TRAIL_BTN });
-  page.html('<div class="wrap"><div class="sk-pagehead"><div><h1 class="sk-title">Alerts</h1><p class="sk-note">Push notifications for this phone</p></div></div><div id="alertsPush"></div><footer>Sharma Electric &amp;amp; HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
+  page.html('<div class="wrap"><div class="sk-pagehead"><div><h1 class="sk-title">Alerts</h1><p class="sk-note">Push notifications for this phone</p></div></div><div id="alertsPush"></div><footer>Sharma Electric & HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
   repaintAlerts();
 }
 function repaintAlerts(){
@@ -2577,7 +2577,7 @@ function repaintAlerts(){
 function buildTV(page){
   PAGES.tv = page;
   page.setHeader({ title: 'TV Mode', trail: TRAIL_BTN });
-  page.html('<div class="wrap wrap--tv"><div class="sk-pagehead"><div><h1 class="sk-title">TV Mode</h1><p class="sk-note">Office TV board — display mode</p></div></div><div class="tvframe-wrap" id="tvFrameWrap"><iframe id="tvFrame" src="https://sharmaelechvac.github.io/sharma-office-tv/" title="Office TV board"></iframe></div><p class="tvnote">The actual Office TV wall board, live inside SHARMA360 — the same page the office screen runs. It shows schedule, inspections, to-schedule, new bids and headlines only — no money and no private notes, ever.</p><p class="tvnote"><a class="tvopen" href="https://sharmaelechvac.github.io/sharma-office-tv/" target="_blank" rel="noopener">Open the board full screen ›</a></p><footer>Sharma Electric &amp;amp; HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
+  page.html('<div class="wrap wrap--tv"><div class="sk-pagehead"><div><h1 class="sk-title">TV Mode</h1><p class="sk-note">Office TV board — display mode</p></div></div><div class="tvframe-wrap" id="tvFrameWrap"><iframe id="tvFrame" src="https://sharmaelechvac.github.io/sharma-office-tv/" title="Office TV board"></iframe></div><p class="tvnote">The actual Office TV wall board, live inside SHARMA360 — the same page the office screen runs. It shows schedule, inspections, to-schedule, new bids and headlines only — no money and no private notes, ever.</p><p class="tvnote"><a class="tvopen" href="https://sharmaelechvac.github.io/sharma-office-tv/" target="_blank" rel="noopener">Open the board full screen ›</a></p><footer>Sharma Electric & HVAC · Lic. EC13013924 · CAC1823596<br>Kept current by Jarvis</footer></div>');
   page.refreshable(function(){ repaintTV(); return Promise.resolve(); });
   if (!window.__tvFitBound) { window.__tvFitBound = true; window.addEventListener('resize', fitTvFrame); }
   fitTvFrame();
