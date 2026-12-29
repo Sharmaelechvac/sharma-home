@@ -287,7 +287,7 @@
     },
     {
      "name": "Education",
-     "count": "3 apps",
+     "count": "4 apps",
      "rows": [
       {
        "u": "https://sharmaelechvac.github.io/sharma-training/",
@@ -302,6 +302,13 @@
        "g": false,
        "n": "NEC Code",
        "d": "NEC 2020 field book · lookup & calcs"
+      },
+      {
+       "u": "https://sharmaelechvac.github.io/sharma-nec-drill/",
+       "i": "i-doc",
+       "g": false,
+       "n": "Daily NEC Drill",
+       "d": "Daily NEC 2023 drill · 5 questions · coach view"
       },
       {
        "u": "https://sharmaelechvac.github.io/sharma-training/#/course",
