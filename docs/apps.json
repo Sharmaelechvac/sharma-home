@@ -68,6 +68,13 @@
      "title": "Finance",
      "rows": [
       {
+       "u": "https://sharmaelechvac.github.io/sharma-budget-sheet/",
+       "i": "i-dollar",
+       "g": true,
+       "n": "Budget Sheet",
+       "d": "Client & home model prices — Electrical & HVAC"
+      },
+      {
        "u": "https://sharmaelechvac.github.io/sharma-crm/",
        "i": "i-users",
        "g": false,
